@@ -1,9 +1,20 @@
+/* Custom Properties */
+:root {
+  --white: #ffffff;
+  --black: #000000;
+  --grey: #757575;
+  --primary-color: #ffc107;
+  --secondary-color: #0097a7;
+}
+
 html {
   font-size: 62.5%;
 }
+
 body {
   font-size: 1.6rem; /* 1rem = 10px */
 }
+
 .title {
   text-align: center;
   font-size: 3.8rem;
