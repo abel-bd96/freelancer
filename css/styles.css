@@ -36,5 +36,12 @@ body {
 }
 
 .navigation {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
 }
 
+.navigation a {
+  color: var(--white);
+  text-decoration: none;
+}
